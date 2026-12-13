@@ -57,37 +57,11 @@
 ### Step 11:
   Stop
 # Program:
-#include <stdio.h>
-
-int main()
-{
-    float math, science, english, avg;
-
-    printf("Enter marks in Math, Science and English: ");
-    scanf("%f %f %f", &math, &science, &english);
-
-    avg = (math + science + english) / 3;
-
-    printf("Average = %.2f\n", avg);
-
-    if (avg >= 90)
-        printf("Grade A");
-    else if (avg >= 75)
-        printf("Grade B");
-    else if (avg >= 50)
-        printf("Grade C");
-    else
-        printf("Grade F");
-
-    return 0;
-}
+<img width="778" height="571" alt="image" src="https://github.com/user-attachments/assets/04e5107b-4ecb-4fad-990b-c0f5d89685e5" />
 
 # Output:
-Enter marks in Math, Science and English: 100 99 93
+<img width="538" height="87" alt="image" src="https://github.com/user-attachments/assets/29ea62d9-a08d-49b6-8917-d94a76089af7" />
 
-Average = 97.33
-
-Grade A
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -120,39 +94,10 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
-#include <stdio.h>
+<img width="725" height="325" alt="image" src="https://github.com/user-attachments/assets/77c33bef-16d3-488b-b1c6-9cc984540e76" />
 
-int main()
-{
-    int i;
-
-    for(i = 1; i <= 10; i++)
-    {
-        printf("15 x %d = %d\n", i, 15 * i);
-    }
-
-    return 0;
-}
 # Output:
-15 x 1 = 15
-
-15 x 2 = 30
-
-15 x 3 = 45
-
-15 x 4 = 60
-
-15 x 5 = 75
-
-15 x 6 = 90
-
-15 x 7 = 105
-
-15 x 8 = 120
-
-15 x 9 = 135
-
-15 x 10 = 150
+<img width="307" height="285" alt="image" src="https://github.com/user-attachments/assets/f5e6a499-e6cc-4240-8d50-0c1d1db8b364" />
 
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -197,38 +142,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
-#include <stdio.h>
+<img width="781" height="635" alt="image" src="https://github.com/user-attachments/assets/e0456690-20b8-489b-8b44-07fcfd8344f4" />
 
-int main()
-{
-    int n, i, flag = 0;
-
-    printf("Enter a number: ");
-    scanf("%d", &n);
-
-    if(n <= 1)
-        flag = 1;
-
-    for(i = 2; i <= n / 2; i++)
-    {
-        if(n % i == 0)
-        {
-            flag = 1;
-            break;
-        }
-    }
-
-    if(flag == 0)
-        printf("Prime number");
-    else
-        printf("Not a prime number");
-
-    return 0;
-}
 # Output:
-Enter a number: 29
+<img width="550" height="121" alt="image" src="https://github.com/user-attachments/assets/f724fb9e-ea06-4a4c-89fb-08bd19ba3c12" />
 
-Prime number
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -278,42 +196,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
-#include <stdio.h>
+<img width="647" height="627" alt="image" src="https://github.com/user-attachments/assets/3add1e30-e432-4464-86b2-b1a15e6a4cff" />
 
-int main()
-{
-    int i, j;
-
-    for(i = 1; i <= 5; i++)
-    {
-        for(j = 1; j <= 5; j++)
-        {
-            if(i == 1)
-                printf("%d", j);
-            else if(i == 5)
-                printf("%d", 6 - j);
-            else if(j == 1)
-                printf("%d", i);
-            else if(j == 5)
-                printf("%d", 5 - i);
-            else
-                printf(" ");
-        }
-        printf("\n");
-    }
-
-    return 0;
-}
 # Output:
-12345
+<img width="97" height="129" alt="image" src="https://github.com/user-attachments/assets/6e83f4c8-69c3-4bbf-ab39-ec682ce8b36f" />
 
-2   3
-
-3   2
-
-4   1
-
-54321
 
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
@@ -372,45 +259,11 @@ int main()
   Stop
 
 # Program:
-#include <stdio.h>
+<img width="668" height="552" alt="image" src="https://github.com/user-attachments/assets/ecf383f8-6ecf-446d-ad73-aa1a33978be0" />
 
-int main()
-{
-    int i, j;
-
-    for(i = 0; i <= 7; i++)
-    {
-        for(j = 0; j < 7-i; j++)
-            printf(" ");
-
-        if(i == 0)
-            printf("0");
-        else
-        {
-            for(j = 7-i; j <= 7; j++)
-                printf("%d ", j);
-
-            printf("0 ");
-
-            for(j = 7; j >= 7-i; j--)
-                printf("%d ", j);
-        }
-
-        printf("\n");
-    }
-
-    return 0;
-}
 # Output:
-               0
-           6 7 0 7 6 
-         5 6 7 0 7 6 5 
-       4 5 6 7 0 7 6 5 4 
-     3 4 5 6 7 0 7 6 5 4 3 
-    2 3 4 5 6 7 0 7 6 5 4 3 2 
-  1 2 3 4 5 6 7 0 7 6 5 4 3 2 1 
-  
-0 1 2 3 4 5 6 7 0 7 6 5 4 3 2 1 0 
+<img width="505" height="266" alt="image" src="https://github.com/user-attachments/assets/bd9bbb82-0761-46e1-91e3-d22127d326e4" />
+
 
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
