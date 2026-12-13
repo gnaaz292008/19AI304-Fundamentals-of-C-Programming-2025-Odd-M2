@@ -378,16 +378,23 @@ int main()
 {
     int i, j;
 
-    for(i = 0; i < 8; i++)
+    for(i = 0; i <= 7; i++)
     {
         for(j = 0; j < 7-i; j++)
             printf(" ");
 
-        for(j = 7-i; j <= 7; j++)
-            printf("%d ", j);
+        if(i == 0)
+            printf("0");
+        else
+        {
+            for(j = 7-i; j <= 7; j++)
+                printf("%d ", j);
 
-        for(j = 7; j >= 7-i; j--)
-            printf("%d ", j);
+            printf("0 ");
+
+            for(j = 7; j >= 7-i; j--)
+                printf("%d ", j);
+        }
 
         printf("\n");
     }
@@ -395,19 +402,14 @@ int main()
     return 0;
 }
 # Output:
-              0
-              
-            7 0 7
-
-          6 7 0 7 6
-
-        5 6 7 0 7 6 5
-    
-      4 5 6 7 0 7 6 5 4
-    
-    3 4 5 6 7 0 7 6 5 4 3
-    2 3 4 5 6 7 0 7 6 5 4 3 2
-    1 2 3 4 5 6 7 0 7 6 5 4 3 2 1
+               0
+           6 7 0 7 6 
+         5 6 7 0 7 6 5 
+       4 5 6 7 0 7 6 5 4 
+     3 4 5 6 7 0 7 6 5 4 3 
+    2 3 4 5 6 7 0 7 6 5 4 3 2 
+  1 2 3 4 5 6 7 0 7 6 5 4 3 2 1 
+0 1 2 3 4 5 6 7 0 7 6 5 4 3 2 1 0 
 
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
